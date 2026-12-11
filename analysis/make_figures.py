@@ -47,7 +47,7 @@ def main() -> None:
 
     # TrueType (Type 42) fonts: some PDF checkers reject matplotlib's default Type 3 fonts
     plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.size": 8, "font.family": "sans-serif", "axes.edgecolor": GRID, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": MUTED})
-    fig, axes = plt.subplots(1, 3, figsize=(6.6, 2.2), sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(6.6, 1.85), sharey=True)
     w = 0.36
     for ax, (ds, dsname) in zip(axes, DATASETS):
         xs = range(len(MODELS))
